@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #0b1c33;
+  --navy-deep: #071422;
+  --navy-mid: #163056;
+  --slate: #3d4a5c;
+  --slate-soft: #5c6b7d;
+  --ivory: #f6f3ee;
+  --paper: #fbfaf7;
+  --line: #d9d3c8;
+  --line-strong: #c4bdb0;
+  --brass: #9a7b4f;
+  --brass-soft: #c4a574;
+  --ink: #142033;
+  --white: #ffffff;
+  --danger: #8b2e2e;
+  --success: #1f4d3a;
+}
+
+@theme inline {
+  --color-navy: var(--navy);
+  --color-navy-deep: var(--navy-deep);
+  --color-navy-mid: var(--navy-mid);
+  --color-slate: var(--slate);
+  --color-slate-soft: var(--slate-soft);
+  --color-ivory: var(--ivory);
+  --color-paper: var(--paper);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-brass: var(--brass);
+  --color-brass-soft: var(--brass-soft);
+  --color-ink: var(--ink);
+  --color-danger: var(--danger);
+  --color-success: var(--success);
+  --font-sans: var(--font-source-sans);
+  --font-serif: var(--font-source-serif);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-source-sans), "Segoe UI", sans-serif;
+}
+
+::selection {
+  background: #d9c7a4;
+  color: var(--navy-deep);
+}
+
+.section-kicker {
+  color: var(--brass);
+  font-size: 0.75rem;
+  font-weight: 650;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.hairline {
+  border-color: var(--line);
+}
