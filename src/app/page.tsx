@@ -1,5 +1,6 @@
 import { Header } from "@/components/Header";
 import { InquiryForm } from "@/components/InquiryForm";
+import { PayPalPlaybookButton } from "@/components/PayPalPlaybookButton";
 
 const LINKEDIN_URL = "https://www.linkedin.com/in/jack-ciesielski-35ba2952";
 
@@ -311,6 +312,79 @@ export default function Home() {
                   <p className="mt-3 text-sm leading-7 text-slate">{step.body}</p>
                 </article>
               ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="resources" className="border-b border-line bg-ivory">
+          <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 lg:py-20">
+            <p className="section-kicker">Filing Guides & Resources</p>
+            <h2 className="mt-3 max-w-3xl font-serif text-3xl text-navy sm:text-4xl">
+              Practical checklists and playbooks for product filings
+            </h2>
+            <p className="mt-4 max-w-3xl text-base leading-7 text-slate">
+              Use these filing guides to prepare SERFF, Florida I-File, and
+              Interstate Compact submissions before examiner review.
+            </p>
+
+            <div className="mt-10 grid gap-5 lg:grid-cols-2">
+              <article className="flex h-full flex-col border border-line bg-paper p-6 sm:p-8">
+                <p className="text-xs font-semibold tracking-[0.16em] text-brass uppercase">
+                  Free · 2-Page PDF
+                </p>
+                <h3 className="mt-4 font-serif text-2xl text-navy">
+                  50-State Product Filing Readiness Checklist
+                </h3>
+                <p className="mt-2 text-sm font-semibold text-navy">
+                  SERFF, Florida OIR I-File & Interstate Compact (IIPRC)
+                </p>
+                <p className="mt-4 text-sm leading-7 text-slate">
+                  Practical pre-submission QA checklist covering filing channel
+                  strategy, policy forms and plain language and readability
+                  requirements, workplace voluntary & supplemental health
+                  watchouts (including hospital indemnity HSA compatibility),
+                  and examiner objection readiness.
+                </p>
+                <div className="mt-auto pt-6">
+                  <a
+                    href="/Jack_Ciesielski_SERFF_Florida_IFile_Readiness_Checklist_FREE.pdf"
+                    download
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center border border-navy bg-navy px-5 py-3 text-sm font-semibold tracking-wide text-ivory transition hover:bg-navy-mid"
+                  >
+                    Download Free Checklist (PDF)
+                  </a>
+                </div>
+              </article>
+
+              <article className="flex h-full flex-col border border-line bg-paper p-6 sm:p-8">
+                <p className="text-xs font-semibold tracking-[0.16em] text-brass uppercase">
+                  $39 · 10-Page PDF Toolkit
+                </p>
+                <h3 className="mt-4 font-serif text-2xl text-navy">
+                  The Practical Playbook for Life, Health & Supplemental Product
+                  Filings
+                </h3>
+                <p className="mt-2 text-sm font-semibold text-navy">
+                  SERFF, Florida I-File, Interstate Compact & DOI Examiner
+                  Objections
+                </p>
+                <p className="mt-4 text-sm leading-7 text-slate">
+                  10-page operational playbook and template kit covering
+                  multi-state rollout sequencing, clean package anatomy, plain
+                  language and readability before/after rewrites, voluntary &
+                  supplemental health (accident, critical illness, hospital
+                  indemnity & HSA compatibility), state DOI examiner objection
+                  workflows, and 3 reusable operational templates.
+                </p>
+                <p className="mt-4 text-sm leading-6 text-slate">
+                  Delivered as a PDF by email after PayPal checkout.
+                </p>
+                <div className="mt-auto">
+                  <PayPalPlaybookButton />
+                </div>
+              </article>
             </div>
           </div>
         </section>
