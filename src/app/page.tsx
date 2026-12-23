@@ -5,6 +5,7 @@ const LINKEDIN_URL = "https://www.linkedin.com/in/jack-ciesielski-35ba2952";
 
 const HIGHLIGHTS = [
   "50-State SERFF Filings",
+  "Florida I-File",
   "Interstate Compact (IIPRC)",
   "Life, Health & Disability",
   "Flexible Project or Retainer Support",
@@ -12,8 +13,8 @@ const HIGHLIGHTS = [
 
 const SERVICES = [
   {
-    title: "SERFF & State DOI Filings",
-    body: "End-to-end 50-state product, form, and rate filings for life, health, supplemental health, and disability lines, including managing state DOI objections through approval.",
+    title: "SERFF, Florida I-File & State DOI Filings",
+    body: "End-to-end 50-state product, form, and rate filings for life, health, supplemental health, and disability lines, including Florida I-File submissions and managing state DOI objections through approval.",
   },
   {
     title: "Interstate Compact (IIPRC) Filings",
@@ -44,7 +45,7 @@ const AUDIENCES = [
   },
   {
     title: "MGAs",
-    body: "Managing general agents bringing products to market and needing a clear path through SERFF, Compact, and state-specific filings.",
+    body: "Managing general agents bringing products to market and needing a clear path through SERFF, Florida I-File, Compact, and state-specific filings.",
   },
   {
     title: "Insurtechs",
@@ -93,7 +94,7 @@ const STEPS = [
   {
     number: "02",
     title: "Drafting, Research & Filing",
-    body: "Prepare compliant forms, research state mandates, and submit via SERFF or IIPRC.",
+    body: "Prepare compliant forms, research state mandates, and submit via SERFF, Florida I-File, or IIPRC.",
   },
   {
     number: "03",
@@ -127,9 +128,9 @@ export default function Home() {
               <p className="mt-6 max-w-2xl text-lg leading-8 text-ivory/80">
                 Jack Ciesielski helps carriers, TPAs, MGAs, and insurtechs get
                 products approved faster across all 50 states. He provides
-                experienced, project-based and fractional SERFF and state
-                regulatory filing support for life, health, supplemental health,
-                and disability products.
+                experienced, project-based and fractional SERFF, Florida I-File,
+                and state regulatory filing support for life, health,
+                supplemental health, and disability products.
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <a
@@ -170,7 +171,9 @@ export default function Home() {
                 </div>
                 <div>
                   <dt className="text-ivory/55">Filing channels</dt>
-                  <dd className="mt-1 text-ivory">SERFF and the Interstate Compact</dd>
+                  <dd className="mt-1 text-ivory">
+                    SERFF, Florida I-File, and the Interstate Compact
+                  </dd>
                 </div>
                 <div>
                   <dt className="text-ivory/55">Engagement style</dt>
@@ -292,6 +295,12 @@ export default function Home() {
             <p className="mt-4 max-w-2xl text-base leading-7 text-slate">
               Engagements can be arranged per filing, hourly, or as an ongoing
               retainer, depending on the volume and duration of the work.
+            </p>
+            <p className="mt-4 max-w-2xl text-base leading-7 text-slate">
+              Jack works either inside the client&apos;s existing SERFF or
+              Florida I-File account as an authorized user, or delivers
+              submission-ready packages for the client&apos;s internal team. The
+              client covers NAIC and state filing fees directly.
             </p>
 
             <div className="mt-10 grid gap-5 lg:grid-cols-3">

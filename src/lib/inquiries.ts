@@ -1,5 +1,5 @@
 export const SERVICE_OPTIONS = [
-  "SERFF & State DOI Filings",
+  "SERFF, Florida I-File & State DOI Filings",
   "Interstate Compact (IIPRC) Filings",
   "Policy Form Drafting & Plain Language",
   "Advertising & Marketing Compliance",

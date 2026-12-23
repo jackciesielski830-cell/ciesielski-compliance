@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   title:
     "Jack Ciesielski | Life, Health & Disability Insurance Regulatory Compliance & Filing Consultant",
   description:
-    "Independent Life, Health & Disability Insurance Regulatory Compliance & Filing Consultant supporting carriers, TPAs, MGAs, and insurtechs with SERFF, IIPRC, and 50-state product filings.",
+    "Independent Life, Health & Disability Insurance Regulatory Compliance & Filing Consultant supporting carriers, TPAs, MGAs, and insurtechs with SERFF, Florida I-File, IIPRC, and 50-state product filings.",
 };
 
 export default function RootLayout({
