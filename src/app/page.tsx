@@ -133,12 +133,21 @@ export default function Home() {
                 and state regulatory filing support for life, health,
                 supplemental health, and disability products.
               </p>
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                 <a
                   href="#contact"
                   className="inline-flex items-center justify-center border border-brass-soft bg-brass px-5 py-3 text-sm font-semibold tracking-wide text-navy-deep transition hover:bg-brass-soft"
                 >
                   Request a Consultation
+                </a>
+                <a
+                  href="/Jack_Ciesielski_SERFF_Florida_IFile_Readiness_Checklist_FREE.pdf"
+                  download
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center border border-ivory/20 px-5 py-3 text-sm font-medium tracking-wide text-ivory/80 transition hover:border-ivory/40 hover:text-ivory"
+                >
+                  Download Free 2-Page Checklist
                 </a>
                 <a
                   href={LINKEDIN_URL}
@@ -149,6 +158,15 @@ export default function Home() {
                   Connect on LinkedIn
                 </a>
               </div>
+              <p className="mt-5 max-w-2xl text-sm leading-6 text-ivory/70">
+                <a
+                  href="#resources"
+                  className="underline decoration-brass-soft/60 underline-offset-4 transition hover:text-ivory"
+                >
+                  Filing Guides: Free 2-Page SERFF & Florida I-File Readiness
+                  Checklist + 10-Page Playbook ($39) — View Guides →
+                </a>
+              </p>
             </div>
 
             <aside className="border border-white/15 bg-navy-mid/60 p-6 lg:mt-8">
